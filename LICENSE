@@ -1,0 +1,45 @@
+Crisp FocusPause — License (v1.0.0)
+
+Copyright (c) 2026 Crisp Studio. All rights reserved.
+
+The Free edition — the `free/` folder in this repository (Chrome MV3 extension
+that pauses up to 3 sites with a fixed 10-second pause screen, a 5-minute
+Continue budget and a daily pause counter) — may be used, modified and
+distributed unmodified with attribution for personal and commercial projects
+free of charge.
+
+The Pro edition — Crisp FocusPause with unlimited sites, smart categories,
+custom pause length 5–60 s, custom prompt, focus schedules, strict mode, the
+weekly stats dashboard and JSON backup — is licensed, not sold:
+
+1. GRANT OF LICENSE
+   A single purchase (Polar or Gumroad) grants one person a non-exclusive,
+   non-transferable, perpetual license to install and use Crisp FocusPause
+   on up to five (5) devices that you own or control, for personal and
+   commercial use. You may modify the files for your own use.
+
+2. RESTRICTIONS
+   You may not redistribute, resell, sublicense, publish, or share the Pro
+   package or any part of its source code, whether free of charge or for a
+   fee. You may not include it in a product, template pack, or service that
+   exposes the Pro features to third parties.
+
+3. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+   IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY ARISING OUT OF OR IN CONNECTION WITH THE SOFTWARE.
+
+4. THIRD-PARTY SERVICES
+   Pro license activation calls Polar's public license-key API using the key
+   shown on your Polar receipt. This software is not affiliated with or
+   endorsed by Google, Chrome, Microsoft Edge, Brave, Arc, or any website it
+   helps you pause.
+
+5. REFUNDS AND SUPPORT
+   Contact a27685608@gmail.com within 14 days of purchase for a refund if
+   the product does not work for you.
+
+Support: a27685608@gmail.com
+Store: https://crisp-studio-hub.pages.dev/

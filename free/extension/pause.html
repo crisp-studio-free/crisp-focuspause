@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Crisp FocusPause Free — Take a breath</title>
+  <link rel="stylesheet" href="pause.css">
+</head>
+<body>
+<main id="app" class="app" data-state="loading">
+  <header class="brand">
+    <img src="icons/icon32.png" alt="" width="22" height="22">
+    <span>Crisp FocusPause · Free</span>
+  </header>
+
+  <section id="pause-view" class="stage" hidden>
+    <p class="eyebrow">Paused before <span id="host">this site</span></p>
+    <h1 class="headline">Take a breath.</h1>
+    <p class="sub">You typed the address. Now choose deliberately.</p>
+
+    <div class="ring-wrap" id="ring-wrap">
+      <svg class="ring" viewBox="0 0 200 200" role="img" aria-label="Pause countdown">
+        <circle class="ring-track" cx="100" cy="100" r="86"></circle>
+        <circle class="ring-progress" id="ring-progress" cx="100" cy="100" r="86"></circle>
+      </svg>
+      <div class="ring-center">
+        <span class="ring-num" id="ring-num">10</span>
+        <span class="ring-unit" id="ring-unit">seconds</span>
+      </div>
+    </div>
+
+    <p class="status" id="status" aria-live="polite">Breathe for 10 more seconds</p>
+
+    <div class="prompt">
+      <label class="prompt-label" for="reason" id="prompt-label">What are you here for?</label>
+      <input class="reason" id="reason" type="text" maxlength="200" autocomplete="off" spellcheck="false" placeholder="One line, if it helps (optional)">
+    </div>
+
+    <div class="actions">
+      <button class="btn primary" id="btn-close" type="button">Close this tab</button>
+      <button class="btn ghost" id="btn-continue" type="button" disabled>Continue for 5 minutes</button>
+    </div>
+
+    <p class="foot">Free edition · up to 3 sites · a 10-second pause · everything stays on this device.</p>
+  </section>
+
+  <section id="empty-view" class="stage empty" hidden>
+    <h1 class="headline">Nothing to pause here.</h1>
+    <p class="sub">Open a site you have listed in Crisp FocusPause Free to see the pause screen.</p>
+  </section>
+</main>
+<script src="pause.js"></script>
+</body>
+</html>
